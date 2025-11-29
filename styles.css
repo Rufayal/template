@@ -1,0 +1,164 @@
+<style>
+
+/* ------------ GLOBAL STYLES ------------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:#fff;
+    color:#333;
+    line-height:1.6;
+}
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ------------ HEADER ------------- */
+header{
+    padding:20px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+header .logo{
+    font-size:24px;
+    font-weight:700;
+}
+header img.flag{
+    width:28px;
+}
+
+/* ------------ HERO SECTION ------------- */
+.hero{
+    padding:60px 0;
+    text-align:center;
+    background:url('https://i.imgur.com/vpS1Eom.png');
+    background-size:cover;
+    background-position:center;
+}
+.hero span.small-title{
+    color:#E2B200;
+    font-weight:600;
+    letter-spacing:1px;
+}
+.hero h1{
+    font-size:48px;
+    max-width:700px;
+    margin:20px auto;
+}
+.hero .tag-list{
+    margin-top:25px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+.tag-list .tag{
+    background:#f7f7f7;
+    padding:10px 18px;
+    border-radius:25px;
+    font-size:14px;
+    cursor:pointer;
+    border:1px solid #e0e0e0;
+    transition:0.3s;
+}
+.tag:hover{
+    background:#FFE047;
+}
+.hero .cta-btn{
+    background:#FFE047;
+    padding:12px 26px;
+    border-radius:25px;
+    display:inline-block;
+    margin-top:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+.hero .cta-btn:hover{
+    background:#F4C300;
+}
+
+/* ------------ YELLOW INFO BLOCK ------------- */
+.info-block{
+    margin:60px 0;
+    background:#FFC820;
+    padding:50px 40px;
+    border-radius:20px;
+    color:#333;
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.info-block .text{
+    flex:1;
+    margin-right:20px;
+}
+.info-block h2{
+    font-size:28px;
+}
+.info-block p{
+    margin:15px 0;
+    max-width:450px;
+}
+.info-block img{
+    width:300px;
+}
+
+/* ------------ DARK SECTION ------------- */
+.dark-section{
+    background:#1c1c1c;
+    padding:70px 40px;
+    border-radius:25px;
+    margin-bottom:70px;
+    color:#fff;
+}
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:20px;
+}
+.stat-card{
+    background:#fff;
+    color:#000;
+    padding:25px;
+    border-radius:15px;
+    font-weight:500;
+    min-height:140px;
+}
+.stat-card.yellow{
+    background:#FFC820;
+}
+
+.dark-section .text-box{
+    margin-top:30px;
+    max-width:500px;
+}
+.dark-section .learn-btn{
+    margin-top:20px;
+    background:#fff;
+    color:#000;
+    padding:10px 22px;
+    border-radius:25px;
+    display:inline-block;
+    font-weight:600;
+}
+
+/* ------------ RESPONSIVE ------------- */
+@media(max-width:900px){
+    .hero h1{ font-size:36px; }
+    .info-block{ flex-direction:column; text-align:center; }
+    .info-block img{ margin-top:20px; }
+}
+
+@media(max-width:600px){
+    .hero h1{ font-size:28px; }
+    header .logo{ font-size:20px; }
+}
+
+</style>
